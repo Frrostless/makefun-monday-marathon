@@ -3,17 +3,17 @@
 
 The brief asks for one elaborate, funny, convincing excuse for
 being late on a Monday morning, up to 280 characters, that could
-really be said to a manager. Version 2, the early-finish
-self-sabotage: the slides were finished Sunday night, and Monday
-morning was spent re-recording the one slide containing a single
-"um". Finishing early created the delay — perfection cost 25
-minutes, and the confession is the excuse.
+really be said to a manager. Version 3, the wrong-time rescue:
+the narrator was ready at 7:40, then his dad called to learn how
+to unmute himself on a call starting at 9. The two clock times
+do the arguing — tech support for a meeting that had not happened
+yet is what made him late to his own.
 """
 
 EXCUSE = (
-    "I finished my slides Sunday night, then spent Monday "
-    "morning re-recording the one slide where I said \"um\" — "
-    "perfection cost me 25 minutes."
+    "I was ready at 7:40, then my dad called to ask how to "
+    "unmute himself on a call that starts at 9 — I became tech "
+    "support for a meeting that hadn't happened."
 )
 
 
