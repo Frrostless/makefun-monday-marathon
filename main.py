@@ -3,18 +3,17 @@
 
 The brief asks for one elaborate, funny, convincing excuse for
 being late on a Monday morning, up to 280 characters, that could
-really be said to a manager. Version 1, the micro-repair trap:
-the mechanic fixes the flat tire in 4 minutes, then spends 15
-minutes telling a story about that same tire in 2019 — and the
-tag reveals that was just the front tire. The two numbers argue
-with each other; the repair was never the delay.
+really be said to a manager. Version 2, the early-finish
+self-sabotage: the slides were finished Sunday night, and Monday
+morning was spent re-recording the one slide containing a single
+"um". Finishing early created the delay — perfection cost 25
+minutes, and the confession is the excuse.
 """
 
 EXCUSE = (
-    "My bike tire was flat, so I walked it to the shop: the "
-    "mechanic fixed it in 4 minutes, then told me a 15-minute "
-    "story about that same tire in 2019 — and that was just "
-    "the front tire."
+    "I finished my slides Sunday night, then spent Monday "
+    "morning re-recording the one slide where I said \"um\" — "
+    "perfection cost me 25 minutes."
 )
 
 
