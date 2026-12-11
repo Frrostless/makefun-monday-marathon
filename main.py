@@ -3,18 +3,18 @@
 
 The brief asks for one elaborate, funny, convincing excuse for
 being late on a Monday morning, up to 280 characters, that could
-really be said to a manager. Version 1, the micro-repair trap:
-the mechanic fixes the flat tire in 4 minutes, then spends 15
-minutes telling a story about that same tire in 2019 — and the
-tag reveals that was just the front tire. The two numbers argue
-with each other; the repair was never the delay.
+really be said to a manager. Challenger prepared 2026-12-11 after
+round 1 (the mechanic line scored 54.63%, 3rd of 3): the politeness
+trap with a quoted promise. The landlord says "two minutes", the
+sofa has to go up 4 floors, and the arithmetic closes the joke —
+the sofa is still on floor 3, and so was the speaker. The numbers
+argue with each other; the promise was the delay.
 """
 
 EXCUSE = (
-    "My bike tire was flat, so I walked it to the shop: the "
-    "mechanic fixed it in 4 minutes, then told me a 15-minute "
-    "story about that same tire in 2019 — and that was just "
-    "the front tire."
+    "I helped my landlord carry a sofa up 4 floors because he "
+    "said \"two minutes\"; the sofa is still on floor 3, and "
+    "so was I."
 )
 
 
